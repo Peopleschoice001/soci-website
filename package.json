@@ -1,0 +1,13 @@
+{
+  "name": "soci-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Seeds for Change Initiative — Website & Admin CMS",
+  "workspaces": ["public-site", "admin"],
+  "scripts": {
+    "dev:site":  "cd public-site && npm run dev",
+    "dev:admin": "cd admin && npm run dev",
+    "build:site":  "cd public-site && npm run build",
+    "build:admin": "cd admin && npm run build"
+  }
+}
